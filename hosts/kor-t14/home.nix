@@ -22,7 +22,7 @@
   kor.desktop.suites.media.enable = true; # imv + mpv
 
   kor.development.neovim.enable = true;
-  kor.development.vscode.enable = true;
+  # kor.development.vscode.enable = true;
 
   kor.desktop.apps.firefox.enable = true;
 
