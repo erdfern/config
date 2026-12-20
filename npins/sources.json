@@ -74,9 +74,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "79a4f46b3cf39d72d66f47fe91c75adf3f953980",
-      "url": "https://github.com/nix-community/flake-firefox-nightly/archive/79a4f46b3cf39d72d66f47fe91c75adf3f953980.tar.gz",
-      "hash": "sha256-cEtlPlsUkgEVdDd4dl/SKvtlkPtM/cf078o+wt8stUc="
+      "revision": "74b1c578344a202148af547032d3e8aea081f0cb",
+      "url": "https://github.com/nix-community/flake-firefox-nightly/archive/74b1c578344a202148af547032d3e8aea081f0cb.tar.gz",
+      "hash": "sha256-25aI0mjRAzcdYEIMtqWJ5wXLQlEbDWBJJYYc+d6wFPM="
     },
     "flake-compat": {
       "type": "Git",
@@ -230,9 +230,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "994c41041a6b4f1e58d01fe07f69a881553678e7",
-      "url": "https://github.com/nix-community/nix-index-database/archive/994c41041a6b4f1e58d01fe07f69a881553678e7.tar.gz",
-      "hash": "sha256-hhm/mu8BU4J3NYffSz8I7B/NChaKE8M5kbU0f/xFMGY="
+      "revision": "4894db370ace3c3b695b176365a012301beff053",
+      "url": "https://github.com/nix-community/nix-index-database/archive/4894db370ace3c3b695b176365a012301beff053.tar.gz",
+      "hash": "sha256-Bv8nKtl0ILD7Eat593E3jH4DOqHkiimDMb+G9YbQN5A="
     },
     "nixos-generators": {
       "type": "Git",
@@ -269,9 +269,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "81c38c9057db80262753abe12b4642a7e1e12868",
-      "url": "https://github.com/nix-community/nur/archive/81c38c9057db80262753abe12b4642a7e1e12868.tar.gz",
-      "hash": "sha256-ZMrhJF09v82X2mHs1sRFhSO3DSELhRWPThIBs5svdxE="
+      "revision": "aa9ff1f07d86eae5e08b791babe0c1dca3157e48",
+      "url": "https://github.com/nix-community/nur/archive/aa9ff1f07d86eae5e08b791babe0c1dca3157e48.tar.gz",
+      "hash": "sha256-+9dub6prt5C8ucD3rzNHMdVldakWXHaD8CEBTcqW9Z4="
     },
     "probe-rs-rules": {
       "type": "Git",
@@ -295,9 +295,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "c60841d57ffe90c58b845298e873b63cca15afdd",
-      "url": "https://github.com/Mic92/sops-nix/archive/c60841d57ffe90c58b845298e873b63cca15afdd.tar.gz",
-      "hash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc="
+      "revision": "031cadb3ecf121a36c6808fd920bc7475e4215e7",
+      "url": "https://github.com/Mic92/sops-nix/archive/031cadb3ecf121a36c6808fd920bc7475e4215e7.tar.gz",
+      "hash": "sha256-aE8NIdGrZ/b9c6htSyYU7kl9tEXyLayCduCYMewX1Yw="
     }
   },
   "version": 8
