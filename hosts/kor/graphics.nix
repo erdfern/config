@@ -24,7 +24,7 @@
       vulkan-validation-layers
       vulkan-tools
       mesa-demos # formerly glxinfo
-      nvtopPackages.amd
+      nvtop
       amdgpu_top
       lact
     ];
